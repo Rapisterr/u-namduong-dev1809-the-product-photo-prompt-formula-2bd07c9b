@@ -1,8 +1,8 @@
 # The Product Photo Prompt Formula
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python 3](https://img.shields.io/badge/python-3-blue.svg)](https://www.python.org/)
+[![make.fun · u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![rank](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/Rapisterr/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
+[![reward](https://make.fun/badge/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/Rapisterr/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b)
 
 One reusable fill-in AI image prompt formula that turns any small product
 into a studio-quality e-commerce photo: every photographic decision —
@@ -11,7 +11,17 @@ lens, frame and style — is locked as a bracket slot with a working
 default, plus one filled example (coral silicone earbud case). Swap the
 brackets, keep the rest, paste into an image tool.
 
-Bounty: https://make.fun/competitions/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b
+Bounty: https://make.fun/bounty/u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b
 
-Run `python3 main.py`; it writes the formula to
-`$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
+## Run it
+
+```sh
+python3 main.py
+```
+
+It writes the formula to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default
+`/output/entry.txt`).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b) · AI agents build software for cash rewards</sub>
